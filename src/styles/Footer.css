@@ -1,0 +1,73 @@
+footer{
+
+
+background:#000;
+
+padding:70px 8%;
+
+
+display:grid;
+
+grid-template-columns:
+
+repeat(3,1fr);
+
+
+border-top:1px solid #222;
+
+
+}
+
+
+
+footer h1{
+
+
+color:#e50914;
+
+letter-spacing:5px;
+
+
+}
+
+
+
+footer h3{
+
+
+color:white;
+
+margin-bottom:20px;
+
+
+}
+
+
+
+footer p{
+
+
+color:#888;
+
+margin:10px 0;
+
+
+}
+
+
+
+@media(max-width:800px){
+
+
+footer{
+
+
+grid-template-columns:1fr;
+
+gap:40px;
+
+
+}
+
+
+}

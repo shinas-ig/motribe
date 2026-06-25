@@ -1,0 +1,139 @@
+/* Car details page styles */
+.details{
+
+
+min-height:100vh;
+
+padding:140px 8% 80px;
+
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+
+gap:50px;
+
+
+background:#050505;
+
+
+}
+
+
+
+.details-image img{
+
+
+width:100%;
+
+border-radius:20px;
+
+
+}
+
+
+
+.details-info h1{
+
+
+font-size:50px;
+
+color:white;
+
+
+}
+
+
+
+.details-info h2{
+
+
+color:#e50914;
+
+font-size:35px;
+
+margin:20px 0;
+
+
+}
+
+
+
+.details-info p{
+
+
+color:#bbb;
+
+font-size:18px;
+
+margin:12px 0;
+
+
+}
+
+
+
+.details-info h3{
+
+
+margin-top:30px;
+
+font-size:25px;
+
+
+}
+
+
+
+.details-info li{
+
+
+margin:12px 0;
+
+color:#ddd;
+
+
+}
+
+
+
+.details-info button{
+
+
+margin-top:30px;
+
+background:#e50914;
+
+color:white;
+
+padding:16px 40px;
+
+border:none;
+
+
+}
+
+
+
+@media(max-width:900px){
+
+
+.details{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+
+.details-info h1{
+
+font-size:35px;
+
+}
+
+
+}
